@@ -2,7 +2,7 @@
 Welcome to the official wiki for the Escape the Backrooms Performance Mod & Tweaks! This mod helps optimize the game's performance, especially for lower-end systems, by adjusting graphics settings, improving frame rates, and providing features like dynamic object streaming.
 
 📑 Table of Contents
-[Overview](https://github.com/NexusUltra11/ETB_Performance-Pro/wiki/_new#overview)
+[Overview](https://github.com/NexusUltra11/ETB_Performance-Pro/wiki/Installation-Guide)
 
 [Installation Guide](https://github.com/NexusUltra11/ETB_Performance-Pro.wiki.git)
 

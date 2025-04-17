@@ -4,7 +4,7 @@ Welcome to the official wiki for the Escape the Backrooms Performance Mod & Twea
 📑 Table of Contents
 [Overview](https://github.com/NexusUltra11/ETB_Performance-Pro/wiki/_new#overview)
 
-[Installation Guide](https://github.com/NexusUltra11/ETB_Performance-Pro/wiki/#installation-guide)
+[Installation Guide](https://github.com/NexusUltra11/ETB_Performance-Pro/wiki/#installation guide)
 
 [Cloning the Repository](https://github.com/NexusUltra11/ETB_Performance-Pro/wiki/_new#cloning-the-repository)
 
